@@ -1,6 +1,6 @@
 # ShakchiVerse Candidate Report
 
-Generated 2026-08-13T13:20:20.042Z. Candidates are never published automatically. Review official sources before approval.
+Generated 2026-12-05T13:32:10.239Z. Candidates are never published automatically. Review official sources before approval.
 
 | Title | Country | Year | Suggested | Confidence | Reasons | Metadata |
 |---|---|---:|---|---:|---|---|
